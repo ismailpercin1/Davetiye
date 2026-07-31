@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gülin & İsmail | Düğün Davetiyesi</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap');
+:root{--bg:#eee7db;--paper:#f7f2e9;--ink:#29231f;--soft:#71685f;--gold:#b79a65}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,sans-serif}
+button,a{font:inherit}.section{min-height:100vh;padding:85px 20px;display:flex;align-items:center;justify-content:center;text-align:center}.paper{background:var(--paper)}
+.inner{width:min(100%,820px);margin:auto}.kicker{font-size:10px;letter-spacing:6px;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500}.orn{width:180px;height:1px;background:var(--gold);margin:25px auto 50px}
+#opening{position:fixed;inset:0;z-index:99;background:var(--bg);display:flex;align-items:center;justify-content:center;transition:.9s}.hide{opacity:0;visibility:hidden;pointer-events:none}
+.envwrap{width:min(88vw,390px);text-align:center;animation:up 1s ease}.env{position:relative;aspect-ratio:1.48;background:#e5d8c3;border:1px solid #c9b693;box-shadow:0 25px 65px #0002;overflow:hidden}.env:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.7%,#846c4b2e 50%,transparent 50.4%),linear-gradient(35deg,transparent 49.7%,#846c4b2e 50%,transparent 50.4%)}.flap{position:absolute;inset:0 0 38%;background:#eadfce;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:1.15s;z-index:2}.env.open .flap{transform:rotateX(180deg)}.seal{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-20%);width:62px;height:62px;border-radius:50%;background:#29231f;color:white;display:grid;place-items:center;font:27px 'Cormorant Garamond';transition:.4s}.env.open .seal{opacity:0}.opening-title{font:italic 42px 'Cormorant Garamond';margin-top:25px}.opening-sub{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--soft);margin-top:5px}.openbtn{margin-top:24px;padding:14px 28px;background:transparent;border:1px solid var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:10px}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+main{opacity:0;transition:1s}main.ready{opacity:1}
+.hero{position:relative;overflow:hidden;color:#fff;padding:0;min-height:100svh}.hero-photo{position:absolute;inset:0;background:linear-gradient(#0001,#0008),url('foto1.jpg') center/cover;animation:zoom 12s ease-out forwards}@keyframes zoom{to{transform:scale(1)}}.hero-content{position:relative;z-index:2;margin-top:auto;padding:25px 20px 70px}.small{font-size:10px;letter-spacing:7px;text-transform:uppercase}.names{font:italic clamp(60px,17vw,110px)/.75 'Cormorant Garamond';margin:20px 0;text-shadow:0 3px 20px #0004}.names span{display:block;font-size:.4em;margin:12px}.intro p{font:28px/1.55 'Cormorant Garamond';color:#655d55;max-width:700px;margin:auto}
+.family{min-height:auto}.familygrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{border:1px solid #cfbd9b;padding:35px 18px}.role{font-size:9px;letter-spacing:5px;color:var(--gold);text-transform:uppercase}.person{font:italic 35px 'Cormorant Garamond';margin-top:10px}.parents{font:20px/1.7 'Cormorant Garamond';margin-top:18px}
+.details{min-height:auto}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.detail{padding:30px 15px;border-top:1px solid #cfbd9b;border-bottom:1px solid #cfbd9b}.dt{font-size:9px;letter-spacing:4px;color:var(--gold);text-transform:uppercase}.dm{font:30px 'Cormorant Garamond';margin-top:9px}.ds{font-size:11px;color:var(--soft);margin-top:5px}
+.pickup{min-height:auto}.box,.loc{border:1px solid #cfbd9b;padding:40px 20px;max-width:760px;margin:auto}.time{font:italic 46px 'Cormorant Garamond';margin:12px}.addr{font-size:12px;line-height:1.8;color:var(--soft)}
+.location{min-height:auto}.locname{font:italic 38px 'Cormorant Garamond'}.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:25px}.mapbtn{display:inline-block;padding:14px 20px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+.video{min-height:auto}.toggle{padding:15px 23px;background:transparent;border:1px solid var(--gold);font-size:10px;letter-spacing:2px;text-transform:uppercase}.videobox{max-height:0;overflow:hidden;opacity:0;transition:.8s;max-width:800px;margin:20px auto 0}.videobox.show{max-height:800px;opacity:1}.videobox video{width:100%;display:block;background:#000}
+.close h2{font:italic clamp(55px,13vw,90px) 'Cormorant Garamond';margin:10px}.close p{font:26px 'Cormorant Garamond';color:var(--soft)}.music{position:fixed;right:17px;bottom:17px;z-index:20;width:54px;height:54px;border:0;border-radius:50%;background:#29231f;color:#fff;font-size:18px}
+@media(max-width:600px){.familygrid,.grid{grid-template-columns:1fr}.section{padding-left:18px;padding-right:18px}}
+</style>
+</head>
+<body>
+
+<div id="opening">
+  <div class="envwrap">
+    <div class="env" id="env"><div class="flap"></div><div class="seal">G&nbsp;İ</div></div>
+    <div class="opening-title">Gülin &amp; İsmail</div>
+    <div class="opening-sub">Düğün Davetiyesi</div>
+    <button class="openbtn" id="open">Davetiye'yi Aç</button>
+  </div>
+</div>
+
+<audio id="music" src="Music.mp3" loop preload="auto"></audio>
+<button class="music" id="musicBtn">♪</button>
+
+<main id="main">
+<section class="section hero"><div class="hero-photo"></div><div class="hero-content"><div class="small">Bir ömür birlikte</div><div class="names">Gülin <span>&amp;</span> İsmail</div><div class="small">05 Eylül 2026</div></div></section>
+
+<section class="section paper intro"><div class="inner"><div class="kicker">Bu güzel günde</div><div class="orn"></div><p>Hayatımızın en güzel başlangıçlarından birini sevdiklerimizle birlikte kutlamak için sizleri düğünümüze bekliyoruz.</p></div></section>
+
+<section class="section paper family"><div class="inner"><div class="kicker">Ailelerimiz</div><h2 style="font-size:64px;font-style:italic;margin:0">Birlikte</h2><div class="orn"></div>
+<div class="familygrid">
+<div class="card"><div class="role">Gelin</div><div class="person">Gülin</div><div class="parents">Nermin<br>Erdoğan <small>(Merhum)</small></div></div>
+<div class="card"><div class="role">Damat</div><div class="person">İsmail</div><div class="parents">Binnur<br>Hüseyin</div></div>
+</div></div></section>
+
+<section class="section details"><div class="inner"><div class="kicker">Düğünümüz</div><h2 style="font-size:64px;font-style:italic;margin:0">Buluşalım</h2><div class="orn"></div>
+<div class="grid">
+<div class="detail"><div class="dt">Tarih</div><div class="dm">05.09.2026</div><div class="ds">Cumartesi</div></div>
+<div class="detail"><div class="dt">Saat</div><div class="dm">19.00 – 23.00</div><div class="ds">Düğünümüz</div></div>
+<div class="detail" style="grid-column:1/-1"><div class="dt">Düğün Salonu</div><div class="dm">Elli4 Park Tesisleri</div></div>
+</div></div></section>
+
+<section class="section paper pickup"><div class="inner"><div class="kicker">Gelin Alma</div><h2 style="font-size:60px;font-style:italic;margin:0">Gelin Alma</h2><div class="orn"></div><div class="box"><div class="dt">05 Eylül 2026</div><div class="time">18.00</div><div class="addr">Ömercikler Mahallesi<br>8069 Sokak No: 28</div></div></div></section>
+
+<section class="section location"><div class="inner"><div class="kicker">Düğün Salonumuz</div><h2 style="font-size:60px;font-style:italic;margin:0">Konum</h2><div class="orn"></div><div class="loc"><div class="locname">Elli4 Park Tesisleri</div><div class="addr">Yol tarifi almak için kullandığınız haritayı seçebilirsiniz.</div><div class="buttons"><a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=40.6800854,30.6534907">Google Maps</a><a class="mapbtn" target="_blank" rel="noopener" href="https://maps.apple.com/?ll=40.6800854,30.6534907&q=Elli4%20Park%20Tesisleri">Apple Maps</a></div></div></div></section>
+
+<section class="section paper video"><div class="inner"><div class="kicker">Düğün Salonumuz</div><h2 style="font-size:58px;font-style:italic;margin:0 0 25px">Salonun Videosunu İzle</h2><button class="toggle" id="toggle">Videoyu Aç</button><div class="videobox" id="vbox"><video id="vid" controls playsinline preload="metadata"><source src="video.mp4" type="video/mp4"></video></div></div></section>
+
+<section class="section close"><div class="inner"><div class="kicker">Sevgiyle</div><h2>Gülin &amp; İsmail</h2><p>Bu özel günümüzde sizleri de aramızda görmekten mutluluk duyacağız.</p><div class="orn"></div><div class="dt">05 EYLÜL 2026 · 19.00 – 23.00</div></div></section>
+</main>
+
+<script>
+const opening=document.getElementById('opening'),env=document.getElementById('env'),main=document.getElementById('main'),open=document.getElementById('open'),music=document.getElementById('music'),musicBtn=document.getElementById('musicBtn');
+open.onclick=async()=>{env.classList.add('open');try{await music.play();musicBtn.textContent='Ⅱ'}catch(e){}setTimeout(()=>{opening.classList.add('hide');main.classList.add('ready')},900)};
+musicBtn.onclick=async()=>{if(music.paused){try{await music.play()}catch(e){}musicBtn.textContent='Ⅱ'}else{music.pause();musicBtn.textContent='♪'}};
+const toggle=document.getElementById('toggle'),vbox=document.getElementById('vbox'),vid=document.getElementById('vid');
+toggle.onclick=()=>{let x=vbox.classList.toggle('show');toggle.textContent=x?'Videoyu Kapat':'Videoyu Aç';if(!x)vid.pause()};
+</script>
+</body>
+</html>
